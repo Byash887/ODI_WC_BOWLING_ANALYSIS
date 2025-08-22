@@ -1,4 +1,5 @@
-This is the project based on the student performance so these ML project required are following
+This is the project based on the cricket ODI WC bowling in which i attempted do the unsuperivesd machinel learing to uderstand the data pattern based on such thing 
+isight are found which are mentioned at the same steps of every code
 
 * pandas
 * NumPy
